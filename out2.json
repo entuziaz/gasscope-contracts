@@ -1,0 +1,14 @@
+{
+    "jsonrpc":"2.0",
+    "id":1,
+    "result":{
+        "programInvoke":null,
+        "transferInvoke":{
+            "ownerAddress":"0000000000000000000000005159345aab821172e795d56274d0f5fdfdc6abd9","callerAddress":"000000000000000000000000cd2a3d9f938e13cd947ec05abc7fe734df8dd826","gas":0,"callValue":"0000000000000000000000000000000000000000000000000000000000000000","msgData":"QpZsaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADI"
+        },
+        "subtraces":[],
+        "result":null,
+        "error":null,
+        "reverted":false
+    }
+}
